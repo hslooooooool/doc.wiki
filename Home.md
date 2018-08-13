@@ -1082,4 +1082,4 @@ window | 	win
 待补充
 
 # 参考
-[Android 开发规范（完结版）]("https://www.jianshu.com/p/45c1675bec69")
+[Android 开发规范（完结版）](https://www.jianshu.com/p/45c1675bec69)
